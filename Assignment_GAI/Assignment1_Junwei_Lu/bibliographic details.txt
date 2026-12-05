@@ -1,0 +1,44 @@
+effective size disagreement:
+"paper_a": {
+    "title": "Effect of vitamin D supplementation on upper and lower limb muscle strength and muscle power in athletes: A meta-analysis",
+    "authors": "Lin Zhang, Minghui Quan, Zhen-Bo Cao",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0215826"
+  },
+  "paper_b": {
+    "title": "Effects of vitamin D supplementation on maximal strength and power in athletes: a systematic review and meta-analysis of randomized controlled trials",
+    "authors": "Marco Sist, Lu Zou, Stuart D. R. Galloway, Nidia Rodriguez-Sanchez",
+    "year": 2023,
+    "doi_or_url": "https://doi.org/10.3389/fnut.2023.1163313"
+  }
+
+
+
+methodological disagreement:
+"paper_a": {
+    "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+    "authors": "Potsawee Manakul, Adian Liusie, Mark J. F. Gales",
+    "year": 2023,
+    "doi_or_url": "https://aclanthology.org/2023.emnlp-main.557/"
+  },
+  "paper_b": {
+    "title": "ChainPoll: A High Efficacy Method for LLM Hallucination Detection",
+    "authors": "Robert Friel, Atindriyo Sanyal",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2310.18344"
+  }
+
+
+replication failure:
+"paper_a": {
+    "title": "Interfering with Theories of Sleep and Memory: Sleep, Declarative Memory, and Associative Interference",
+    "authors": "Jeffrey M. Ellenbogen, Justin C. Hulbert, Robert Stickgold, David F. Dinges, Sharon L. Thompson-Schill",
+    "year": 2006,
+    "doi_or_url": "https://doi.org/10.1016/j.cub.2006.05.024"
+  },
+  "paper_b": {
+    "title": "Does sleep protect memories against interference? A failure to replicate",
+    "authors": "Carrie Bailes, Mary Caldwell, Erin J. Wamsley, Matthew A. Tucker",
+    "year": 2020,
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0220419"
+  }
