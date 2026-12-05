@@ -1,0 +1,21 @@
+Title: Interfering with Theories of Sleep and Memory: Sleep, Declarative Memory, and Associative Interference
+
+Authors: Ellenbogen et al.
+
+Year: 2006
+
+Section: Summary
+
+Mounting behavioral evidence in humans supports the claim that sleep leads to improvements in recently acquired, nondeclarative memories. Examples include motor-sequence learning [1, 2]; visual-discrimination learning [3]; and perceptual learning of a synthetic language [4]. In contrast, there are limited human data supporting a benefit of sleep for declarative (hippocampus-mediated) memory in humans (for review, see [5]). This is particularly surprising given that animal models (e.g., [6–8]) and neuroimaging studies (e.g., [9]) predict that sleep facilitates hippocampus-based memory consolidation.
+
+We hypothesized that we could unmask the benefits of sleep by challenging the declarative memory system with competing information (interference). This is the first study to demonstrate that sleep protects declarative memories from subsequent associative interference, and it has important implications for understanding the neurobiology of memory consolidation.
+
+Section: Results
+
+Participants first learned a list of word-pair associates (Ai–Bi), followed by a 12 hr, off-line, retention period containing sleep or wakefulness. After this retention period, but prior to testing, the sleep and wake groups were each split into interference and no-interference conditions (Figure 1). Subjects in the interference conditions learned a new list of word pairs (Ai–Ci) 12 min prior to testing, whereas the no-interference subjects went directly to testing. For all participants, the primary outcome was mean percent cued recall of the target words (Bi).   
+
+We performed pairwise comparisons of individual groups by using two-tailed t tests (assuming unequal variances). Statistical analyses for recall performance were conducted on data (proportion of correct answers) after arcsine transformation of all measures [10]. (Means, standard deviations, and standard errors are presented numerically and graphically in their untransformed form.) In the no-interference conditions, mean recall was marginally higher in the sleep group (mean [M] = 94%, standard deviation [SD] = 7) than in the wake group (M = 82%, SD = 17), t(18) = 1.97, p = .064. However, in the interference conditions, there was a large and highly significant difference between the sleep-interference group (M = 76%, SD = 17) and wake-interference group (M = 32%, SD = 19), t(22) = 5.34, p < .0001 (Table 1). 
+
+We also performed a two-way, between-subjects ANOVA (n = 48) demonstrating significant main effects of sleep [F(1,47) = 26.93, p < .0001] and interference [F(1,47) = 46.17, p < .0001], as well as a significant sleep-by-interference interaction [F(1,47) = 5.84, p = .02] (Figure 2).   We also examined a number of outcome variables that do not directly impact our hypothesis but that address a common concern in sleep research: circadian performance. We compared the total number of trials necessary for a subject to learn all the word pairs at different times of day and found no significant differences between training in the morning (a.m.) and evening (p.m.) [A–B lists – p.m.: M = 105, SD = 23; a.m.: M = 118, SD = 42; t(36) = [verify original statistic], p = .22; and A–C lists – p.m.: M = 99, SD = 23; a.m.: M = 115, SD = 39; t(18) = [verify original statistic], p = 0.23]. We also compared second-list recall (C of A–C) at 12 min after training and found no significant differences between the morning and evening performance [a.m.: M = 96%, SD = 6; p.m.: M = 94%, SD = 8; t(21) = 0.71, p = 0.49].   
+
+To further address the concern for time-of-day effects, we ran an additional, independent group: 24 hr PM-to-PM, with interference (24-hr-PM-I). Participants in this group (n = 12) underwent the same screening, training, and testing procedures as those in the two 12 hr interference groups, Sleep-I and Wake-I. However, unlike the Sleep-I and Wake-I groups, this 24-hr-PM-I group was tested and trained at the same time of day (9 p.m.). Performance in this 24-hour-PM-I group (M = 71%, SD = 25) was nearly identical to that in the Sleep-I group, t(20) = [verify original statistic], p = 0.75, and significantly better than that in the Wake-I group, t(21) = 4.13, p < .001 (Figure 3).  

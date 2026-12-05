@@ -1,0 +1,14 @@
+[
+  {
+    "pair_id": "pair1_methodological_dis",
+    "output": "{\n  \"conflicting_claim\": \"Both papers claim that their proposed hallucination detection method outperforms existing alternatives, but they report different performance metrics and datasets, leading to contradictory statements about which method is superior.\",\n  \"conflict_type\": \"Contradictory results\",\n  \"explanation\": \"Paper 1 asserts that ChainPoll achieves an aggregate AUROC of 0.781 on the RealHall benchmark, beating all other metrics by a large margin. Paper 2, on the other hand, claims that SelfCheckGPT attains higher AUC‑PR scores and better correlation on sentence‑level and passage‑level factuality tasks, but it does not evaluate ChainPoll or use the RealHall datasets. Because each paper evaluates its method on distinct datasets and metrics, the claims of superiority cannot be directly compared, resulting in a contradictory assertion about which approach is best.\"\n}"
+  },
+  {
+    "pair_id": "pair2_replication_failure",
+    "output": "```json\n{\n  \"conflicting_claim\": \"Sleep protects declarative memories from subsequent associative interference.\",\n  \"conflict_type\": \"Contradictory results\",\n  \"explanation\": \"Ellenbogen et al. (2006) report a large, significant advantage for sleep over wake in recall after interference, suggesting sleep protects memories. Bailes et al. (2020) attempted to replicate this protocol and found no difference between sleep and wake groups, indicating that sleep does not confer protection against interference. The two studies therefore present directly opposing empirical findings regarding the same phenomenon.\"\n}\n```"
+  },
+  {
+    "pair_id": "pair3_effective_size_dis",
+    "output": "{\n  \"conflicting_claim\": \"Vitamin D supplementation improves lower‑limb muscle strength in athletes.\",\n  \"conflict_type\": \"Contradictory results\",\n  \"explanation\": \"Paper 1 reports a statistically significant positive effect of vitamin D on lower‑limb strength (SMD = 0.55, 95% CI 0.12 to 0.98, p = 0.01). In contrast, Paper 2 finds no significant effect on lower‑body strength (SMD = 0.26, 95% CI −0.13 to 0.65, p = 0.19) and overall concludes that vitamin D does not improve maximal strength or power. Thus the two studies disagree on the existence of a beneficial effect on lower‑limb strength.\"\n}"
+  }
+]
