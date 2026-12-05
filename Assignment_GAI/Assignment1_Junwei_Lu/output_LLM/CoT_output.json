@@ -1,0 +1,14 @@
+[
+  {
+    "pair_id": "pair1_methodological_dis",
+    "output": "```json\n{\n  \"conflicting_claim\": \"The superiority of the proposed hallucination detection method over existing alternatives.\",\n  \"conflict_type\": \"Definition / scope mismatch\",\n  \"explanation\": \"Paper 1 asserts that ChainPoll achieves the highest AUROC (0.781) on its RealHall benchmark, claiming it outperforms all other metrics. Paper 2, however, evaluates SelfCheckGPT on a different dataset (WikiBio) and reports higher AUC‑PR and correlation scores against grey‑box baselines. Because the two papers use distinct evaluation metrics, datasets, and benchmarks, their claims of superiority cannot be directly compared, leading to a scope mismatch rather than a direct contradiction.\"\n}\n```"
+  },
+  {
+    "pair_id": "pair2_replication_failure",
+    "output": "```json\n{\n  \"conflicting_claim\": \"Sleep protects declarative memories from subsequent associative interference versus sleep does not protect memories from retroactive interference.\",\n  \"conflict_type\": \"Contradictory results\",\n  \"explanation\": \"Ellenbogen et al. (2006) report a large, significant advantage for sleep over wake in the presence of interference, with a sleep‑interference mean recall of 76% versus 32% for wake. Bailes et al. (2020) attempted to replicate this protocol and found no significant difference between sleep and wake groups under interference, concluding that sleep does not protect against retroactive interference. The two studies therefore present directly opposing empirical findings regarding the same sleep‑interference effect.\"\n}\n```"
+  },
+  {
+    "pair_id": "pair3_effective_size_dis",
+    "output": "```json\n{\n  \"conflicting_claim\": \"Paper 1 claims that vitamin D supplementation significantly improves lower‑limb muscle strength in athletes, whereas Paper 2 reports no statistically significant effect on lower‑body strength (SMD 0.26, 95% CI −0.13 to 0.65).\",\n  \"conflict_type\": \"Contradictory results\",\n  \"explanation\": \"Paper 1’s meta‑analysis of eight RCTs found a significant positive effect on lower‑limb strength (SMD = 0.55, 95% CI 0.12–0.98, p = 0.01). In contrast, Paper 2’s meta‑analysis of eleven RCTs reported a non‑significant small effect (SMD = 0.26, 95% CI −0.13 to 0.65, p = 0.19). The differing conclusions about lower‑limb strength represent a direct conflict in reported outcomes.\"\n}\n```"
+  }
+]

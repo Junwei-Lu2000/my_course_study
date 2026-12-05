@@ -1,0 +1,21 @@
+{
+  "pair_id": "zhang-pair3",
+  "domain": "sports science / nutrition and exercise physiology",
+  "paper_a": {
+    "title": "Effect of vitamin D supplementation on upper and lower limb muscle strength and muscle power in athletes: A meta-analysis",
+    "authors": "Lin Zhang, Minghui Quan, Zhen-Bo Cao",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0215826"
+  },
+  "paper_b": {
+    "title": "Effects of vitamin D supplementation on maximal strength and power in athletes: a systematic review and meta-analysis of randomized controlled trials",
+    "authors": "Marco Sist, Lu Zou, Stuart D. R. Galloway, Nidia Rodriguez-Sanchez",
+    "year": 2023,
+    "doi_or_url": "https://doi.org/10.3389/fnut.2023.1163313"
+  },
+  "conflicting_claim": "Whether vitamin D supplementation produces a statistically significant improvement in lower-limb muscle strength in athletes and yields meaningful strength gains, or whether it does not significantly improve maximal strength (upper or lower body) or muscle power across baseline vitamin D levels.",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Abstract, Results, and Figure 2: across 8 RCTs (284 athletes), overall muscle strength showed no significant effect (SMD = 0.05, 95% CI: -0.39 to 0.48, p = 0.84) and muscle power showed no significant effect (SMD = 0.05, 95% CI: -0.24 to 0.34, p = 0.73), but subgroup analysis reported a statistically significant effect on lower-limb muscle strength (SMD = 0.55, 95% CI: 0.12 to 0.98, p = 0.01), while upper-limb muscle strength was non-significant (SMD = -0.19, 95% CI: -0.73 to 0.36, p = 0.50).",
+  "evidence_b": "Abstract, Methods, and Results (Figures 5-7): across 12 included RCTs (480 athletes; 11 RCTs and 436 athletes in the main quantitative outcomes stratified by baseline 25(OH)D < 75 vs. >= 75 nmol/L), vitamin D supplementation significantly increased serum 25(OH)D (overall SMD = 1.20, p = 0.0001), but showed no statistically significant effect on change from baseline in upper-body 1RM strength (< 75 nmol/L: SMD = 0.25, p = 0.47; overall p = 0.67), lower-body 1RM strength (< 75 nmol/L: SMD = 0.26, p = 0.19; >= 75 nmol/L: SMD = 0.14, p = 0.76; overall p = 0.18), or muscle power (overall SMD = 0.06, p = 0.55).",
+  "explanation": "Both papers are meta-analyses of RCTs evaluating vitamin D supplementation on muscle strength and power in athletes, but they report different effect sizes and conclusions regarding lower-limb strength: Paper A reports a statistically significant positive effect on lower-limb muscle strength (SMD = 0.55), whereas Paper B—restricting strength outcomes to multi-joint 1RM tests and incorporating more recent RCTs with baseline-change SMD analyses—finds no statistically significant effect on lower-body 1RM strength, upper-body 1RM strength, or muscle power. Differences in outcome definitions (mixed strength tests vs. 1RM), included trials, and statistical modeling contribute to the disagreement in estimated effect sizes and practical conclusions."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "manakul-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+    "authors": "Potsawee Manakul, Adian Liusie, Mark J. F. Gales",
+    "year": 2023,
+    "doi_or_url": "https://aclanthology.org/2023.emnlp-main.557/"
+  },
+  "paper_b": {
+    "title": "ChainPoll: A High Efficacy Method for LLM Hallucination Detection",
+    "authors": "Robert Friel, Atindriyo Sanyal",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2310.18344"
+  },
+  "conflicting_claim": "Whether zero-resource sampling-consistency methods (such as SelfCheckGPT) are an effective approach to black-box LLM hallucination detection, or whether WikiBio-style benchmarks have limited relevance to modern LLMs and prompted LLM-judge methods (such as ChainPoll) achieve stronger performance on harder benchmarks like RealHall.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 1 states SelfCheckGPT is 'the first zero-resource hallucination detection solution that can be applied to black-box systems.' Section 6 and Table 1 describe 238 GPT-3 (text-davinci-003) generated WikiBio passages (1,908 annotated sentences). Section 7.1 and Table 2 report sentence-level AUC-PR and passage-level Pearson/Spearman correlations across five variants (BERTScore, QA, n-gram, NLI, Prompt), stating that SelfCheckGPT—especially with Prompt and NLI—outperforms grey-box probability/entropy baselines in sentence-level detection and passage-level ranking.",
+  "evidence_b": "Abstract, Section 1.1, and Section 3 introduce RealHall (four datasets across RealHall Closed and RealHall Open) after arguing that prior benchmarks have 'very limited relevance to the powerful LLMs used in practice today.' Abstract and Section 1.1 (Table 1) report an aggregate AUROC of 0.781 on RealHall (above SelfCheck-Bertscore at 0.673 and SelfCheck-NGram at 0.644), with the Abstract stating it beats the next best theoretical algorithm by 11% and industry standards by over 23%. Section 6.1 and Appendix Section A.1.1 specifically review SelfCheckGPT and note limitations of WikiBio-style data (narrow scope and memorization concerns).",
+  "explanation": "Both papers address automatic LLM hallucination detection, but they differ in detection methodology (sampling consistency across stochastic completions vs. multi-sample chain-of-thought LLM judging with ChainPoll), benchmark design (GPT-3 WikiBio biographies vs. RealHall's open- and closed-domain datasets), and evaluation metrics (AUC-PR and passage correlations vs. AUROC). Paper B critiques prior benchmarks including WikiBio-style data as less representative of modern LLMs and reports strong AUROC gains for ChainPoll on RealHall, whereas Paper A argues for sampling consistency as an effective zero-resource black-box method on WikiBio."
+}
